@@ -1,5 +1,7 @@
 # Love, Consumption and Digitalisation in Spain
 
+**Live report:** https://javierechube14.github.io/cis-3508-love-consumption-digitalisation/
+
 ### An Exploratory Sociological Analysis of CIS Survey 3508
 
 **An independent research project exploring romantic beliefs, consumption-related relationship rituals and attitudes towards dating apps in Spain.**
